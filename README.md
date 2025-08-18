@@ -155,6 +155,6 @@ python scripts/get_vendor_summary.py
 
 **Madhur**  
 Data/Business Analyst  
-📧 Email: mmadhurm110@gmail.com  
+📧 Email: mmadhurm11@gmail.com  
 
 
